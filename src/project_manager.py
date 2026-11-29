@@ -7,3 +7,14 @@ def validateProject(projectPath):
         return True
     else:
         return False
+
+def registerProject(projectName, projectPath, registeredProjects):
+    if validateProject(projectPath):
+        if projectName not in registeredProjects:
+            registeredProjects[projectName] = projectPath
+            return True
+        else:
+            return False
+    else:
+        return False
+       
